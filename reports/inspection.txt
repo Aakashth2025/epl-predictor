@@ -1,0 +1,94 @@
+=== Per season ===
+1617: rows=380 cols=65 teams=20 dates=2016-08-13..2017-05-21 bad_dates=0 missing_cols=[]
+1718: rows=380 cols=65 teams=20 dates=2017-08-11..2018-05-13 bad_dates=0 missing_cols=[]
+1819: rows=380 cols=62 teams=20 dates=2018-08-10..2019-05-12 bad_dates=0 missing_cols=[]
+1920: rows=380 cols=106 teams=20 dates=2019-08-09..2020-07-26 bad_dates=0 missing_cols=[]
+2021: rows=380 cols=106 teams=20 dates=2020-09-12..2021-05-23 bad_dates=0 missing_cols=[]
+2122: rows=380 cols=106 teams=20 dates=2021-08-13..2022-05-22 bad_dates=0 missing_cols=[]
+2223: rows=380 cols=106 teams=20 dates=2022-08-05..2023-05-28 bad_dates=0 missing_cols=[]
+2324: rows=380 cols=106 teams=20 dates=2023-08-11..2024-05-19 bad_dates=0 missing_cols=[]
+2425: rows=380 cols=120 teams=20 dates=2024-08-16..2025-05-25 bad_dates=0 missing_cols=[]
+2526: rows=380 cols=132 teams=20 dates=2025-08-15..2026-05-24 bad_dates=0 missing_cols=[]
+2627: rows=130 cols=114 teams=20 dates=2026-08-21..2026-12-03 bad_dates=0 missing_cols=[]
+
+=== Combined ===
+shape: (3930, 18)
+columns common to every season: 29
+
+missing values:
+ Date          0
+HomeTeam      0
+AwayTeam      0
+FTHG          0
+FTAG          0
+FTR           0
+HS            0
+AS            0
+HST           0
+AST           0
+HC            0
+AC            0
+HY            0
+AY            0
+HR            0
+AR            0
+Season        0
+ParsedDate    0
+
+dtypes:
+ Date                     str
+HomeTeam                 str
+AwayTeam                 str
+FTHG                   int64
+FTAG                   int64
+FTR                      str
+HS                     int64
+AS                     int64
+HST                    int64
+AST                    int64
+HC                     int64
+AC                     int64
+HY                     int64
+AY                     int64
+HR                     int64
+AR                     int64
+Season                   str
+ParsedDate    datetime64[us]
+
+=== Sanity checks ===
+duplicate fixtures: 0
+FTR disagrees with score: 0
+shots on target > shots: 1
+
+result share:
+ FTR
+H    0.446
+A    0.320
+D    0.234
+
+goal means:
+ FTHG    1.555
+FTAG    1.277
+
+team names (35): ['Arsenal', 'Aston Villa', 'Bournemouth', 'Brentford', 'Brighton', 'Burnley', 'Cardiff', 'Chelsea', 'Coventry', 'Crystal Palace', 'Everton', 'Fulham', 'Huddersfield', 'Hull', 'Ipswich', 'Leeds', 'Leicester', 'Liverpool', 'Luton', 'Man City', 'Man United', 'Middlesbrough', 'Newcastle', 'Norwich', "Nott'm Forest", 'Sheffield United', 'Southampton', 'Stoke', 'Sunderland', 'Swansea', 'Tottenham', 'Watford', 'West Brom', 'West Ham', 'Wolves']
+
+first 3 rows:
+                               0                    1                    2
+Date                   13/08/16             13/08/16             13/08/16
+HomeTeam                Burnley       Crystal Palace              Everton
+AwayTeam                Swansea            West Brom            Tottenham
+FTHG                          0                    0                    1
+FTAG                          1                    1                    1
+FTR                           A                    A                    D
+HS                           10                   14                   12
+AS                           17                   13                   13
+HST                           3                    4                    6
+AST                           9                    3                    4
+HC                            7                    3                    5
+AC                            4                    6                    6
+HY                            3                    2                    0
+AY                            2                    2                    0
+HR                            0                    0                    0
+AR                            0                    0                    0
+Season                     1617                 1617                 1617
+ParsedDate  2016-08-13 00:00:00  2016-08-13 00:00:00  2016-08-13 00:00:00
