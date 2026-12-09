@@ -1,0 +1,13 @@
+model,season,matches,accuracy,log_loss,brier
+Baseline,2324,380,0.4605,1.0535,0.6368
+Baseline,2425,380,0.4079,1.0816,0.6561
+Baseline,both,760,0.4342,1.0676,0.6464
+Logistic Regression,2324,380,0.5816,0.9204,0.5411
+Logistic Regression,2425,380,0.5368,0.9887,0.5909
+Logistic Regression,both,760,0.5592,0.9546,0.566
+Random Forest,2324,380,0.5789,0.9356,0.5508
+Random Forest,2425,380,0.5368,0.9974,0.5951
+Random Forest,both,760,0.5579,0.9665,0.573
+XGBoost,2324,380,0.5789,0.9333,0.5493
+XGBoost,2425,380,0.5368,0.9982,0.5955
+XGBoost,both,760,0.5579,0.9658,0.5724
