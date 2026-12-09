@@ -1,0 +1,4 @@
+,accuracy,log_loss,brier
+Random Forest,0.5579,0.9665,0.573
+XGBoost,0.5579,0.9658,0.5724
+Logistic Regression,0.5592,0.9546,0.566
