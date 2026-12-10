@@ -1,0 +1,26 @@
+task,model,metric,value
+1X2,Poisson,accuracy,0.5632
+1X2,Poisson,log_loss,0.9498
+1X2,Poisson,brier,0.5631
+1X2,Logistic Regression,accuracy,0.5592
+1X2,Logistic Regression,log_loss,0.9546
+1X2,Logistic Regression,brier,0.566
+1X2,Baseline,accuracy,0.4342
+1X2,Baseline,log_loss,1.0676
+1X2,Baseline,brier,0.6464
+goals (home),Poisson,MAE,0.9817
+goals (home),Poisson,RMSE,1.241
+goals (home),Baseline,MAE,1.0862
+goals (home),Baseline,RMSE,1.3345
+goals (away),Poisson,MAE,0.8893
+goals (away),Poisson,RMSE,1.1623
+goals (away),Baseline,MAE,0.9509
+goals (away),Baseline,RMSE,1.2513
+Over 2.5,Poisson,log_loss,0.6783
+Over 2.5,Poisson,brier,0.2427
+Over 2.5,Baseline,log_loss,0.6837
+Over 2.5,Baseline,brier,0.2453
+BTTS,Poisson,log_loss,0.6864
+BTTS,Poisson,brier,0.2466
+BTTS,Baseline,log_loss,0.6918
+BTTS,Baseline,brier,0.2493
