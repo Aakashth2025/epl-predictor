@@ -1,0 +1,37 @@
+task,model,metric,value
+1X2,Baseline,accuracy,0.4263
+1X2,Baseline,log_loss,1.0851
+1X2,Baseline,brier,0.6565
+1X2,Baseline,macro_f1,0.1993
+1X2,Logistic Regression,accuracy,0.4711
+1X2,Logistic Regression,log_loss,1.0336
+1X2,Logistic Regression,brier,0.6232
+1X2,Logistic Regression,macro_f1,0.3538
+1X2,Random Forest,accuracy,0.4632
+1X2,Random Forest,log_loss,1.0355
+1X2,Random Forest,brier,0.6226
+1X2,Random Forest,macro_f1,0.3475
+1X2,XGBoost,accuracy,0.4684
+1X2,XGBoost,log_loss,1.0519
+1X2,XGBoost,brier,0.6347
+1X2,XGBoost,macro_f1,0.3511
+1X2,Poisson,accuracy,0.4684
+1X2,Poisson,log_loss,1.0299
+1X2,Poisson,brier,0.6194
+1X2,Poisson,macro_f1,0.3535
+goals (home),Poisson,MAE,0.9333
+goals (home),Poisson,RMSE,1.127
+goals (home),Baseline,MAE,0.9966
+goals (home),Baseline,RMSE,1.1688
+goals (away),Poisson,MAE,0.8509
+goals (away),Poisson,RMSE,1.0674
+goals (away),Baseline,MAE,0.8824
+goals (away),Baseline,RMSE,1.0851
+Over 2.5,Poisson,log_loss,0.6932
+Over 2.5,Poisson,brier,0.25
+Over 2.5,Baseline,log_loss,0.6882
+Over 2.5,Baseline,brier,0.2475
+BTTS,Poisson,log_loss,0.6868
+BTTS,Poisson,brier,0.2469
+BTTS,Baseline,log_loss,0.6885
+BTTS,Baseline,brier,0.2477

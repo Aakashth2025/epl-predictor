@@ -1,0 +1,54 @@
+=== Baseline ===
+              precision    recall  f1-score   support
+
+           H       0.43      1.00      0.60       162
+           D       0.00      0.00      0.00       104
+           A       0.00      0.00      0.00       114
+
+    accuracy                           0.43       380
+   macro avg       0.14      0.33      0.20       380
+weighted avg       0.18      0.43      0.25       380
+
+=== Logistic Regression ===
+              precision    recall  f1-score   support
+
+           H       0.52      0.73      0.61       162
+           D       0.00      0.00      0.00       104
+           A       0.40      0.53      0.45       114
+
+    accuracy                           0.47       380
+   macro avg       0.31      0.42      0.35       380
+weighted avg       0.34      0.47      0.40       380
+
+=== Random Forest ===
+              precision    recall  f1-score   support
+
+           H       0.50      0.73      0.59       162
+           D       0.00      0.00      0.00       104
+           A       0.40      0.51      0.45       114
+
+    accuracy                           0.46       380
+   macro avg       0.30      0.41      0.35       380
+weighted avg       0.33      0.46      0.39       380
+
+=== XGBoost ===
+              precision    recall  f1-score   support
+
+           H       0.50      0.74      0.60       162
+           D       0.00      0.00      0.00       104
+           A       0.41      0.51      0.45       114
+
+    accuracy                           0.47       380
+   macro avg       0.30      0.42      0.35       380
+weighted avg       0.34      0.47      0.39       380
+
+=== Poisson ===
+              precision    recall  f1-score   support
+
+           H       0.52      0.72      0.60       162
+           D       0.00      0.00      0.00       104
+           A       0.40      0.54      0.46       114
+
+    accuracy                           0.47       380
+   macro avg       0.31      0.42      0.35       380
+weighted avg       0.34      0.47      0.39       380
